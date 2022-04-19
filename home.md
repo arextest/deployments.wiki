@@ -29,13 +29,6 @@ AREX: AREX is a “Differential Testing” and “Record and Replay Testing” T
   - Automatically compare the results, analyze the differences intelligently, and display the differences one by one
   - Continuous accumulation of regression test cases
 
-### arexTest Open Source
-
-### arexTest Cloud
-
-### arexTest Enterprise
-
-## Getting started
 
 ### Features
 
@@ -57,16 +50,6 @@ AREX: AREX is a “Differential Testing” and “Record and Replay Testing” T
 #### Stub
 
 - stub inner request/response
-
-## areXTest basics
-
-### areXTest config
-
-### arexTest schedule
-
-## Best practices
-
-## Authentication
 
 ## Installation
 
@@ -178,14 +161,3 @@ docker run  -v "$PWD":/usr/src/arex --rm -p 8088:8080 --name petclinic-new   -w 
 - Your cann import or export all Configration by YAML file
   ![config yaml](https://raw.githubusercontent.com/arextest/dev-ops/main/doc/images/config-yaml.png)
 
-## Permissions
-
-## Troubleshooting
-
-## Developers
-
-## Release notes
-
-## API Reference
-
-## Copyright notice
